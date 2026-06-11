@@ -1,0 +1,7 @@
+rule "High CO2 Levels Rule"
+when
+    co2 >= 1000
+then
+    exhaust_fan = ON;
+    alarm = ON;
+end

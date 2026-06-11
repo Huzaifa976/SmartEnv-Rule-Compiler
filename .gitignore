@@ -1,0 +1,10 @@
+# Compiled Binaries
+env_compiler
+sim_runner
+
+# OS Metadata
+.DS_Store
+
+# IDE Configurations
+.vscode/
+.idea/

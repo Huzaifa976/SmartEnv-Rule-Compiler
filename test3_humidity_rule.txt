@@ -1,0 +1,7 @@
+rule "Optimal Humidity Rule"
+when
+    humidity < 40.0
+then
+    sprinkler = ON;
+    dehumidifier = OFF;
+end

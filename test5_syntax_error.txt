@@ -1,0 +1,6 @@
+rule "Invalid Rule Case
+when
+    temp @ 35.0
+    fan = ON
+    heater = OFF;
+end

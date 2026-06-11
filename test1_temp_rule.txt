@@ -1,0 +1,7 @@
+rule "High Temperature Rule"
+when
+    temp > 30.0
+then
+    fan = ON;
+    heater = OFF;
+end
